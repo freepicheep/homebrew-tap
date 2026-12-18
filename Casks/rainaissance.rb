@@ -1,6 +1,6 @@
 cask "rainaissance" do
-  version "4.1.0"
-  sha256 "6693c0aaa08b2d7aabb3ffcd1c4c84136e453a98911664bd2558114e64d35e7d"
+  version "5.0.0"
+  sha256 "b411c5d5147c8060bffc252a7592f08c055d06707a4d8e3ca94b1a61ef9fb984"
 
   url "https://github.com/freepicheep/rainaissance-releases/releases/download/v#{version}/Rainaissance.#{version}.dmg"
   name "Rainaissance"
